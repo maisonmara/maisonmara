@@ -47,7 +47,10 @@
     .link.secondary { background:transparent; color:var(--wine); }
     .link.secondary:hover { background:var(--wine); color:#fffaf5; }
     .link { position:relative; }
-    .symbol { position:absolute; left:20px; top:50%; transform:translateY(-50%); width:20px; text-align:center; color:var(--champagne); font-size:17px; line-height:1; }
+    .symbol { position:absolute; left:20px; top:50%; transform:translateY(-50%); width:20px; height:20px; color:var(--champagne); }
+    .link.secondary .symbol { color:#a0703f; }
+    .link.secondary:hover .symbol { color:var(--champagne); }
+    .symbol svg { width:20px; height:20px; display:block; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
     footer { margin-top:25px; color:#8a7777; font-size:10px; letter-spacing:.12em; text-transform:uppercase; }
     @media(hover:none) { .link:hover { background:var(--wine); color:#fffaf5; transform:none; } .link.secondary:hover { background:transparent; color:var(--wine); } }
     @media(max-width:380px) { .panel{padding:34px 19px 26px} .logo{max-width:240px} }
@@ -70,16 +73,16 @@
            ================================================================ -->
       <nav class="links" aria-label="Liens Maison Marā">
         <a class="link" href="https://www.planity.com/maison-mara-49100-angers" target="_blank" rel="noopener">
-          <span class="symbol">✦</span> Prendre rendez-vous
+          <span class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span> Prendre rendez-vous
         </a>
         <a class="link secondary" href="https://www.instagram.com/maisonmara.angers?utm_source=qr" target="_blank" rel="noopener">
-          <span class="symbol">◎</span> Instagram
+          <span class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".9" fill="currentColor"/></svg></span> Instagram
         </a>
         <a class="link secondary" href="https://maps.app.goo.gl/ByJ2JYHKc31qUUJf6?g_st=ic" target="_blank" rel="noopener">
-          <span class="symbol">⌖</span> Nous trouver
+          <span class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg></span> Nous trouver
         </a>
         <a class="link secondary" href="https://search.google.com/local/writereview?placeid=ChIJi3sSlxJ5CEgR9gBDbaTrnRA" target="_blank" rel="noopener">
-          <span class="symbol">★</span> Laisser un avis Google
+          <span class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span> Laisser un avis Google
         </a>
       </nav>
       <footer>Maison Marā · Angers</footer>
